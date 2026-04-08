@@ -1,0 +1,7 @@
+# Personal financial data - never commit
+riseup-desktop/data/
+riseup-desktop/**/*.json
+riseup-desktop/__pycache__/
+
+# Keep directory structure
+!.gitignore
